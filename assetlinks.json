@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.frabjous_begonia_a69429.twa",
+        "sha256_cert_fingerprints": ["F7:43:83:DE:6A:6C:C7:06:BC:16:D5:D1:3B:87:1F:A2:B7:9F:C6:EB:71:DC:9B:CB:65:C3:D6:8B:84:1A:02:F6"]
+      }
+    }]
